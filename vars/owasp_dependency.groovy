@@ -1,4 +1,4 @@
 def call() {
-    dependencyCheck additionalArguments: '--scan ./ --format ALL --disableNvdApi', odcInstallation: 'OWASP'
+    dependencyCheck additionalArguments: '--scan ./ --format ALL --noupdate', odcInstallation: 'OWASP'
     dependencyCheckPublisher pattern: '**/dependency-check-report.xml'
 }
